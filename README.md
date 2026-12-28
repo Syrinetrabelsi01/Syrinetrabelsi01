@@ -7,7 +7,7 @@
 
 I study Computer Systems Engineering at MedTech in Tunis. I like projects where hardware and software meet: a board, a few sensors, and the code that makes them useful.
 
-I'm looking for a **2-month internship** in embedded systems or IoT, between **mid-May and the end of August 2027**. You can reach me on [LinkedIn](https://www.linkedin.com/in/syrinetrabelsi1).
+You can reach me on [LinkedIn](https://www.linkedin.com/in/syrinetrabelsi1).
 
 ### Projects
 
