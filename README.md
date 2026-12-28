@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Syrine Trabelsi, Computer Systems Engineering student. Embedded systems, IoT, networking. A small microchip character waves and says hello, world." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v2-dark.svg">
+  <img src="assets/banner-v2-light.svg" alt="Syrine Trabelsi, Computer Systems Engineering student. Embedded systems, IoT, networking. A small microchip character waves and says hello, world." width="100%">
 </picture>
 
 ### Hi, I'm Syrine 👋
@@ -12,9 +12,9 @@ You can reach me on [LinkedIn](https://www.linkedin.com/in/syrinetrabelsi1).
 ### Projects
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ihomie-dark.svg"><img src="assets/ihomie-light.svg" width="270" alt="I-Homie: home assistant on STM32 with voice commands, sensors and actuators. Team project."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/thermogo-dark.svg"><img src="assets/thermogo-light.svg" width="270" alt="ThermoGo: ESP32 device that monitors medicine temperature. Team of 5, 1st place at MedTech Project Day 2026."></picture>
-  <a href="https://github.com/Syrinetrabelsi01/quiznet-tcp-udp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quiznet-dark.svg"><img src="assets/quiznet-light.svg" width="270" alt="QuizNet: multiplayer quiz game in Python over TCP and UDP sockets."></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ihomie-v2-dark.svg"><img src="assets/ihomie-v2-light.svg" width="270" alt="I-Homie: home assistant on STM32 with voice commands, sensors and actuators. Team project."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/thermogo-v2-dark.svg"><img src="assets/thermogo-v2-light.svg" width="270" alt="ThermoGo: ESP32 device that monitors medicine temperature. Team of 5, 1st place at MedTech Project Day 2026."></picture>
+  <a href="https://github.com/Syrinetrabelsi01/quiznet-tcp-udp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quiznet-v2-dark.svg"><img src="assets/quiznet-v2-light.svg" width="270" alt="QuizNet: multiplayer quiz game in Python over TCP and UDP sockets."></picture></a>
 </p>
 
 ### What I work with
